@@ -1,0 +1,32 @@
+1 known [ 18, 10 ] detected [ 18, 10.2 ] mm
+2 known [ 8, 56 ] detected [ 8.1, 56.1 ] mm
+3 known [ 20, 18 ] detected [ 20.1, 18.1 ] mm
+4 known [ 18, 10 ] detected [ 18.1, 10.1 ] mm
+5 known [ 8, 56 ] detected [ 8.1, 56.1 ] mm
+6 known [ 20, 18 ] detected [ 20.1, 18.1 ] mm
+7 known [ 18, 10 ] detected [ 18, 10 ] mm
+8 known [ 8, 56 ] detected [ 8, 56 ] mm
+9 known [ 20, 18 ] detected [ 20, 18.1 ] mm
+10 known [ 18, 10 ] detected [ 18.2, 10.2 ] mm
+11 known [ 8, 56 ] detected [ 8.1, 56.1 ] mm
+12 known [ 20, 18 ] detected [ 20.2, 18.1 ] mm
+Target ring centers [
+  [ 259.5, 335.5 ],
+  [ 732.5, 335.5 ],
+  [ 732.5, 807.5 ],
+  [ 259.5, 807.5 ]
+]
+PASS · worst absolute synthetic span error 0.20 mm
+Example Example · 18 × 10 mm · Estimated allowance 0.48 mm
+Perspective 20.1 × 18.1 mm · Estimated allowance 0.69 mm
+Export 20.1 18.1 0.69
+Two views passed
+Ruler Example · 18 mm · Estimated allowance 0.24 mm
+PASS {'file', 'blob'}
+paste detected markers
+drop detected markers
+Manual points 28 × 16 mm · Estimated allowance 0.55 mm
+PASS
+plate.stl internal XY span [20.70000076 18.69998741]
+Fit-coupon.stl internal XY span [20.70000076 18.69998741]
+PASS

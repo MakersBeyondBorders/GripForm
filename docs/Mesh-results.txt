@@ -1,0 +1,54 @@
+examples/Angled.stl
+[32.94570923 32.94570923 78.        ] 1
+examples/Clamshell.stl
+[86. 20. 78.] 2
+examples/Core-Pencil.stl
+[68.         38.         82.69999695] 2
+examples/Core-Teaspoon.stl
+[68.         38.         82.69999695] 2
+examples/Core-Toothbrush.stl
+[68.         38.         82.69999695] 2
+examples/Cross.stl
+[32.95982742 32.95982742 78.        ] 1
+examples/Jacket.stl
+[68.40000153 40.         78.        ] 2
+examples/Keyed.stl
+[ 89.92671967  48.92671967 103.90000153] 2
+examples/Left.stl
+[37.7066803  31.81934547 78.        ] 1
+examples/Loop.stl
+[64.4799118  32.95982742 78.        ] 1
+examples/M4.stl
+[98. 23. 78.] 2
+examples/Multi.stl
+[32.94570923 32.94570923 78.        ] 1
+examples/Pencil.stl
+[32.95982742 32.95982742 78.        ] 1
+examples/Personal.stl
+[40.24922943 33.36851883 78.        ] 1
+examples/Right.stl
+[37.7066803  31.81934547 78.        ] 1
+examples/Spoon.stl
+[36.92671967 36.92671967 94.        ] 1
+examples/Strap.stl
+[71.91965485 16.47991371 78.        ] 2
+examples/Toothbrush.stl
+[36.95978928 29.56783295 94.        ] 1
+complete.zip plate.stl [66.92671967 36.92671967 96.69999695]
+complete.zip Receiver.stl [36.92671967 36.92671967 94.        ]
+complete.zip Cartridge.stl [24.         27.71281242 96.69999695]
+complete.zip Fit-coupon.stl [59.         29.         14.69999981]
+offline.zip plate.stl [32.95982742 32.95982742 78.        ]
+offline.zip Grip.stl [32.95982742 32.95982742 78.        ]
+offline.zip Fit-coupon.stl [18.09949493 18.09949493 12.        ]
+examples/Discovery-Kit.zip 01-Cylinder.stl [28.         28.         28.64999962]
+examples/Discovery-Kit.zip 02-Cylinder.stl [32.         32.         28.64999962]
+examples/Discovery-Kit.zip 03-Cylinder.stl [36.         36.         28.64999962]
+examples/Discovery-Kit.zip 04-Oval.stl [28.         22.39999962 28.64999962]
+examples/Discovery-Kit.zip 05-Rounded triangle.stl [29.11999893 29.86821556 28.64999962]
+PASS
+grip/plate.stl [68.40000153 40.         78.        ]
+grip/Jacket.stl [40. 40. 78.]
+grip/Rigid-core.stl [22.39999962 25.8652916  78.        ]
+grip/Fit-coupon.stl [18.09949493 18.09949493 12.        ]
+PASS handoff
